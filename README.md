@@ -1,5 +1,6 @@
 # pocket-pad
-<img width="702" height="1600" alt="screenshot-pad1" src="https://github.com/user-attachments/assets/affa8120-8505-445d-aa14-e017e8833617" />
+<img width="1600" height="702" alt="screenshot-pad3" src="https://github.com/user-attachments/assets/b7b41b88-0462-4a99-acdb-693b400833c4" />
+
 
 
 A customizable virtual gamepad for your PC with Wi-Fi and USB support. Turn an Android phone into a virtual Xbox 360 / DualShock 4 controller (plus optional keyboard & mouse) using the PocketPad app and a small Python server.
