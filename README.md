@@ -1,5 +1,7 @@
 # pocket-pad
 <img width="1600" height="702" alt="screenshot-pad3" src="https://github.com/user-attachments/assets/b7b41b88-0462-4a99-acdb-693b400833c4" />
+<img width="1600" height="702" alt="screenshot-pad4" src="https://github.com/user-attachments/assets/db0b07b1-a92f-4615-9341-38f5f083c8b5" />
+<img width="1361" height="693" alt="image" src="https://github.com/user-attachments/assets/6176d1d5-513b-4495-a8c8-8e7f56751e04" />
 
 
 
